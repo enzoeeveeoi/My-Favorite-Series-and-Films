@@ -1,0 +1,38 @@
+body {background: linear-gradient(black 65%, darkred); font-family: Arial, sans-serif; color: white;}
+
+.main-title { background-color: black; padding: 30px; color: red; border: 3px groove red; font-size: 50px; border-radius: 10px; text-align: center; box-shadow: 10px 10px 5px rgba(255, 0, 0, 0.6); text-shadow: 3px 3px 20px red;}
+
+.main-subtitle { text-align: center; background-color: black; border: 3px ridge red; color: rgb(255, 0, 0); border-radius: 10px; text-shadow: 3px 3px 20px red; box-shadow: 10px 10px 5px  rgba(255, 0, 0, 0.6);}
+
+.image {display: block; margin: auto;  width: 60%;}
+
+.main-text {color: rgb(255, 0, 0);}
+
+.main-link {display: inline-block; text-decoration: none; color: rgb(255, 0, 0); transition: 0.3s;}
+.main-link:hover { background-color: rgb(255, 0, 0); transform: scale(1.1); color: rgb(0, 0, 0);}
+
+.button { background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer;  transition: 0.3s;}
+.button:hover {background-color: rgb(255, 255, 255);  transform: scale(1.1);  box-shadow: 0 0 15px rgb(255, 255, 255); color: black; }
+
+.main-top { background: linear-gradient(to bottom, black 10%, darkred 60%, black 100%); padding: 40px;}
+
+.main-bottom { background: black; padding: 40px;}
+
+body { margin: 0;}
+
+body {background: linear-gradient(black 65%, rgb(0, 255, 17)); font-family: Arial, sans-serif; color: white;}
+
+.second-title { background-color: black; padding: 30px; color: rgb(255, 255, 255); border: 3px groove rgb(0, 255, 17); font-size: 50px; border-radius: 10px; text-align: center; box-shadow: 10px 10px 5px rgb(0, 255, 17); text-shadow: 3px 3px 20px rgb(0, 255, 17); }
+
+.second-subtitle {text-align: center; background-color: black; border: 3px ridgergb(0, 255, 17); color: rgb(255, 255, 255); border-radius: 10px; text-shadow: 3px 3px 10px rgb(0, 255, 17); box-shadow: 10px 10px 5px rgb(0, 255, 17);}
+
+.second-text {color: #ffffff;}
+
+.second-link {display: inline-block; text-decoration: none; color: rgb(255, 255, 255); transition: 0.3s;}
+.second-link:hover { background-color:rgb(255, 255, 255); transform: scale(1.1); color: rgb(0, 255, 17);}
+
+.second-top { background: linear-gradient(to bottom, black 10%,rgb(0, 255, 17) 60%, black 100%); padding: 40px;}
+
+.second-bottom { background: black; padding: 40px;}
+
+body { margin: 0;}
